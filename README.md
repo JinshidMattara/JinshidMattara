@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi there, I'm Jinshid Mattara!</h1>
+<h1 align="center">👋 Hi there, I'm Jinshid M!</h1>
 
 <h3 align="center">Full Stack Developer | MERN | Next.js | TypeScript</h3>
 
